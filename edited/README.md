@@ -54,3 +54,7 @@ cyan_headtrader_rules_text_v5.mp4: same copy on bg_01_cyan_desk_logo (was bg_05)
 
 ## FOMC skit (27 Nov 2026)
 cyan_shorting_before_fomc.mp4: "Me shorting right before FOMC". Seedance 2.5 skit (made earlier, file supplied by Gabriel). Cyan holds a short through the FOMC press conference, one huge green candle blasts through his building's roof, debris rains on him; end card "Halcyon Discord – Don't trade FOMC alone". 14.9s, 1080x1920, "AI generated" tag burned in. Scheduled Instagram Reel, Sat 28 Nov 11pm MYT, AI label on.
+
+## cyan_one_bad_day_v2.mp4
+- "One bad day / is not a bad life" chart reel, recreated from an @unprofitrader reference with a drawn Cyan walking down the red drop, line traced from the ref, Halcyon cyan, futures-only P&L cards, reference audio. Built free in code (render2.py).
+- Scheduled: Instagram @tradercyan, Tue 1 Dec 2026 05:00 MYT (REEL, AI-generated flag on).
