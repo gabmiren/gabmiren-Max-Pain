@@ -26,7 +26,8 @@ Max goes all in, Chad tells him to relax, one giant red candle wipes him out, th
   - c4 red snap and Chad "Ooof." (start still 1, end still 5): hf job 2b8d74ba
 - Chart: episodes/02-just-relax/kit/tools/make_chart_max.py (screen box re-measured for the flat monitor).
 - Edit: built in the Higgsfield sandbox with kit/tools/build_episode.py at 1080x1920, then 1.1x speed with the music added at normal speed. Night grade on the blue shots, dip to black after the red, end card fade in. Captions in Montserrat ExtraBold, timed from the transcript of the finished cut.
-- Final: max_pain_just_relax_v2.mp4, 17.3 s, on Higgsfield: https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/45f1cf55-2031-4ab5-85dc-9f968d797821.mp4
+- v2 (first end card, Still 5 with text), 17.3 s: https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/45f1cf55-2031-4ab5-85dc-9f968d797821.mp4
+- Final: max_pain_just_relax_v3.mp4, 17.75 s. New end card: side-angle still of the giant red candle bursting out of the screen and through the floor (Gabriel, Gemini), held 0.5 s longer. https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/d90f4b6f-3466-414d-907b-7e4e28f20422.mp4
 - Status: ready, not scheduled yet.
 
 ## Scene stills, Day in the Life
