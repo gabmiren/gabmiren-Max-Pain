@@ -34,6 +34,13 @@ Max goes all in, Chad tells him to relax, one giant red candle wipes him out, th
 - v6 (current): realistic trading screen replaces the handover's cartoon chart. Generic dark futures platform (no real brand) drawn by kit/tools/make_chart_real.py: NQ1! 1m candles, OHLC readout, price axis with live tag, volume, blue LONG 12 position line with P&L, account balance (about $5,000 down to $230 on the drop), "Margin call · position closed" alert, panel softness, bloom and phone grain. UI scaled 1.3x so it reads on a phone. Audio fix and sax bgm kept, peak -2.1 dBFS. https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/b68486e2-e5b8-46d6-ac93-234e48ab5f1a.mp4
 - Status: ready, not scheduled yet.
 
+## Ep 3 Me while trading (built 2 Dec 2026)
+
+Recreation of a "This job is driving me crazy / Me at work" reel: Max leaning back in his chair, lazily scrolling his cracked gold phone while the trading monitors run. Genjutsu Lite on the Higgsfield site (Gabriel's free generation), driving video = the reference with its text removed, reference images = locked Ep 3 still + Max master + monitor still (no Chad image). Text: "Bro, trading is so stressful" (top) and "Me while trading:" (over his chest), Montserrat ExtraBold white with black outline, in the reference's positions.
+
+- Final: episodes/03-me-at-work/final/max_pain_me_while_trading_v1.mp4, 13.9 s, 720x1280, cost 0 credits.
+- Status: ready, not scheduled yet.
+
 ## Scene stills, Day in the Life
 
 First frames each clip was animated from, in the order of the final video. Saved in the Higgsfield library.
