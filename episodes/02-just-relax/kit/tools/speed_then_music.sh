@@ -1,0 +1,4 @@
+#!/bin/sh
+# usage: speed_then_music.sh nomusic.mp4 bgm out.mp4   (speeds picture+dialogue+sfx ${SPD:-1.1}x, pitch kept; bgm stays at normal speed)
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$1"); T=$(python3 -c "print(round($D/${SPD:-1.1},3))"); F=$(python3 -c "print(round($D/${SPD:-1.1}-1.5,3))")
+ffmpeg -v error -y -i "$1" -i "$2" -filter_complex "[0:v]setpts=PTS/${SPD:-1.1},fps=24[v];[0:a]atempo=${SPD:-1.1},aresample=48000,asplit=2[d1][d2];[1:a]atrim=7:$(python3 -c "print(7+$T)"),asetpts=PTS-STARTPTS,volume=-7dB,afade=t=out:st=$F:d=1.5,aresample=48000[mus];[mus][d2]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[musd];[d1][musd]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.7:level=0[a]" -map "[v]" -map "[a]" -t $T -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$3"

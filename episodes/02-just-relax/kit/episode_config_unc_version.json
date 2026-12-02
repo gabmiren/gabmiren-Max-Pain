@@ -1,0 +1,303 @@
+{
+ "title": "Unc Trader ep7: Just relax (ref_timing)",
+ "output": "UncTrader_ep7_JustRelax_v6.mp4",
+ "size": [
+  720,
+  1280
+ ],
+ "fps": 24,
+ "segments": [
+  {
+   "name": "trader",
+   "clip": "source-clips/c1_trader.mp4",
+   "in": 0.3,
+   "out": 1.9,
+   "zoom": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.42
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.42
+    ]
+   ],
+   "gain_db": 6
+  },
+  {
+   "name": "chart1",
+   "clip": "source-clips/chart_a.mp4",
+   "in": 0,
+   "out": 2.7,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.47
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.47
+    ]
+   ]
+  },
+  {
+   "name": "unc",
+   "clip": "source-clips/c2_unc.mp4",
+   "in": 1.25,
+   "out": 3.35,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.05,
+     0.5,
+     0.45
+    ]
+   ],
+   "gain_db": 9
+  },
+  {
+   "name": "okay",
+   "clip": "source-clips/c3_two.mp4",
+   "in": 0.4,
+   "out": 1.5,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.05,
+     0.5,
+     0.45
+    ]
+   ],
+   "gain_db": 9
+  },
+  {
+   "name": "chart2",
+   "clip": "source-clips/chart_b.mp4",
+   "in": 0,
+   "out": 1.9,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.47
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.47
+    ]
+   ]
+  },
+  {
+   "name": "stare",
+   "clip": "source-clips/c3_two.mp4",
+   "in": 2.4,
+   "out": 4.5,
+   "zoom": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.45
+    ],
+    [
+     1,
+     1.14,
+     0.5,
+     0.45
+    ]
+   ],
+   "gain_db": 6
+  },
+  {
+   "name": "drop",
+   "clip": "source-clips/chart_c.mp4",
+   "in": 0,
+   "out": 1.2,
+   "zoom": [
+    [
+     0,
+     1.12,
+     0.5,
+     0.47
+    ]
+   ]
+  },
+  {
+   "name": "red",
+   "clip": "source-clips/c4_red_fadeout.mp4",
+   "in": 0.0,
+   "out": 4.0,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "gain_db": -2
+  },
+  {
+   "name": "end card (fade in)",
+   "clip": "source-clips/endcard_fadein.mp4",
+   "in": 0.0,
+   "out": 2.0,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "captions": {
+  "font": "tools/fonts/press-start-2p.ttf",
+  "size": 34,
+  "color": [
+   255,
+   255,
+   255
+  ],
+  "stroke": [
+   0,
+   0,
+   0
+  ],
+  "stroke_width": 4,
+  "center_x": 360,
+  "bottom": 930,
+  "max_width": 640,
+  "pitch": 44,
+  "lines": [
+   {
+    "seg": 2,
+    "in": 1.46,
+    "out": 1.72,
+    "text": "All"
+   },
+   {
+    "seg": 2,
+    "in": 1.72,
+    "out": 2.02,
+    "text": "right,"
+   },
+   {
+    "seg": 2,
+    "in": 2.08,
+    "out": 2.36,
+    "text": "just"
+   },
+   {
+    "seg": 2,
+    "in": 2.38,
+    "out": 3.24,
+    "text": "relax."
+   },
+   {
+    "seg": 3,
+    "in": 0.66,
+    "out": 1.12,
+    "text": "Okay."
+   },
+   {
+    "seg": 7,
+    "in": 1.81,
+    "out": 2.4,
+    "text": "Ooh."
+   }
+  ]
+ },
+ "hook": {
+  "font": "tools/fonts/Nunito-Black.ttf",
+  "size": 52,
+  "color": [
+   255,
+   221,
+   51
+  ],
+  "stroke": [
+   0,
+   0,
+   0
+  ],
+  "stroke_width": 5,
+  "top": 170,
+  "line_gap": 64,
+  "until": 4.25,
+  "lines": [
+   "pov: you went all in",
+   "on a trade"
+  ]
+ },
+ "labels": [],
+ "sfx": [
+  {
+   "file": "build/drone_ref_timing.wav",
+   "t": 0.0,
+   "gain_db": -13
+  },
+  {
+   "file": "build/heartbeat_loud.wav",
+   "t": 7.5,
+   "gain_db": 4
+  },
+  {
+   "file": "tools/sfx/vine_boom.wav",
+   "t": 11.86,
+   "gain_db": -7
+  },
+  {
+   "file": "tools/sfx/fah.wav",
+   "t": 12.85,
+   "gain_db": -3
+  }
+ ],
+ "loudness": false,
+ "peak_limit": 0.7,
+ "look_checked_by_eye": {
+  "chart_a.mp4": "monitor close-up",
+  "chart_b.mp4": "monitor close-up",
+  "chart_c.mp4": "red flood by design",
+  "c4_red.mp4": "red light by design",
+  "c1_trader.mp4": "same room",
+  "c2_unc.mp4": "same room",
+  "c3_two.mp4": "same room",
+  "c4_red_nothud.mp4": "red light by design",
+  "c4_red_fadeout.mp4": "red light by design",
+  "endcard_fadein.mp4": "end card"
+ },
+ "music": {
+  "file": "build/bgm_track.mp4",
+  "start": 7,
+  "gain_db": -7,
+  "duck": true,
+  "fade_out": 1.5
+ },
+ "speed": 1.1,
+ "_note": "v8: build without music, speed 1.1x in post, then add bgm at normal speed (see build/speed_then_music.sh)"
+}
