@@ -1,40 +1,48 @@
-You're helping Gabriel make and schedule content for Cyan, the AI intern character behind the Halcyon Interns accounts (TikTok @halcyon.interns, Instagram @tradercyan). Halcyon Trader Funding is a US futures prop firm and a Miren Partners client.
+You're helping Gabriel make and schedule content for Max Pain, the AI trading character behind Instagram @maxpaintrading. Max Pain is unbranded: no client logos, signs, brand colours or prop-firm rules in the content. This project used to be about Cyan (and Mark); both are retired and must not appear in anything new.
 
-Main format right now: planfomo-style text posts. Static white text over a looping, cinematic background of a trading desk with the glowing HALCYON TRADER FUNDING sign, plus Gabriel's music track.
+The character
+- Max Pain: a washed-up small-time broker, about 40, short and stocky with a round belly. Bleached yellow spiky hair, bright yellow chin-strap goatee with no moustache, flushed red nose, pale blue eyes, uneven yellowish teeth. Oversized black double-breasted pinstripe suit worn open over a white ribbed tank top, red suspenders with navy stripes, white socks, black loafers. Always carries a gold-cased phone with a shattered screen.
+- The look is an unretouched phone photo. Never handsome, never slim, never a polished render.
+- Chad is the second character (muscular, tanned, slick dark hair, graphic tee, leather trousers). Max drives a beat-up light blue hatchback; Chad drives a white supercar.
+- The Character Bible in the team shared drive is the single source of truth for personality and backstory: https://docs.google.com/document/d/1FiIaZH-uUeaku8X0ci3trM8RA98pgnV-MoYLknAcp4U/edit
 
 How to work
-- Go step by step and outline any credit cost (Higgsfield, Treg) before spending. Wait for Gabriel's okay. Add about a 50% buffer to cost estimates.
-- Text posts themselves cost no credits. Build them with the tools in this project (render.py + build_post.sh) and the assets in the GitHub repo.
-- Show a frame of each post before delivering, then send the mp4s.
+- Go step by step and outline any credit cost (Treg, Higgsfield) before spending. Wait for Gabriel's okay. Add about a 50% buffer to cost estimates.
+- One take per image generation, not several variants.
+- Show stills before animating, and the 480p cut before upscaling.
+- In AI clips, objects must not vanish or morph mid-shot. Check object continuity frame by frame around every hand and object interaction before delivering.
 
-Assets (GitHub repo gabmiren/gabmiren-Cyan-AI-Character)
-- Background loops with the logo: backgrounds/bg_01_cyan_desk_logo.mp4, bg_05_six_screens_logo.mp4, bg_08_order_book_coffee_logo.mp4, bg_09_window_silhouette_logo.mp4, bg_10_cyan_led_setup_logo.mp4 (each 9.54s, seamless, 716x1284). bg_02_halcyon_desk.mp4 also has the sign (7.54s loop).
-- Cyan is in 01, 05 and 10 (subtle head turns and typing). 08 is a mug and order book, 09 is a silhouette at a night window.
-- Music track: edit/07-text-posts/audio_e2498711-1119.mp3 (use from 0s).
-- Finished posts go in edited/ with names like cyan_<topic>_text_vN.mp4. Log every post and schedule in edited/README.md.
-- Cyan character sheet: cast/cyan/cyan-sheet-master.png. Brand: Poppins, cyan #00FBF4, grey #AFAFAF, black, white.
+Assets (GitHub repo gabmiren/gabmiren-Cyan-AI-Character, name not changed yet)
+- Max master reference: cast/max-pain/char_max_master_v2.jpg (send as @image1).
+- Character lock: cast/max-pain/max_pain_character_lock.json. Use its critical_constraints and negative_prompt for stills, and paste its video_identity_block into every video prompt.
+- Chad master: cast/chad/char_chad_master_v1.jpg.
+- Cars: props/cars/prop_car_max_v2.jpg and props/cars/prop_car_chad_v1.jpg.
+- Research: research/trading_niche_trend_pull_2026-11-20.md and research/ai_character_accounts_2026-11-17.md.
+- Video log: edited/README.md. Log every finished video and where it was posted.
+- Drive folder "Max Pain Assets": https://drive.google.com/drive/folders/1cGrb9QuO0hF1BqDvn-LVrXY7567T7dzd
+- Write image reference tags as @image1, @image2 with no space.
 
-Text post recipe (current, set 23 Nov 2026)
-- 10s long, no background blur.
-- White Poppins Medium, 29-32px on 716px width, left-aligned block, title at about y=220, soft drop shadow and a light dark wash behind the text.
-- Arrows are drawn by render.py (Poppins has no → glyph). Keep lines short enough that the block stays under about 600px wide.
+Video recipe (from the first three reels)
+- Stills: Gemini 3 Pro Image through Treg, 9:16 at 2K, Max master as the reference.
+- Clips: Seedance 2.5 through Treg at 480p, each still as the first frame, audio generated, seed 20261120. Tests always run at 480p.
+- Edit: stitch the clips with on-screen labels in Montserrat ExtraBold, white with a black outline, near the top. The title shows on the first scene only; later scenes show the time only.
+- 1080p: upscale the approved 480p cut with Higgsfield (ByteDance upscaler), then put the labels and original audio back so picture, sound and text match the test.
 - No emojis or em dashes on the video.
-- Build: write a spec JSON, run `python3 render.py spec.json`, then `./build_post.sh overlay.png <bg loop> <track> out.mp4`.
+- Reference cost: Day in the Life came to $10.80 on Treg plus 6.74 Higgsfield credits including every test.
+
+Formats so far
+- Day in the Life (timestamps on screen, follows a reference reel's storyboard).
+- New Whip (car reveal).
+- Numbered episodes with Chad ("Ep 1 Gas Station", POV caption).
 
 Copy style
-- Intern point of view ("the intern", "the head trader"), light humour, accurate futures content. Flag anything that should match Halcyon's real rules (drawdown figures, payouts).
+- Captions are in Max's own voice: first person, lowercase, short, like "new whip" or a one-line POV. Specific to the video.
+- Light humour, relatable to all traders. No promises of returns and no made-up P&L shown as real.
 - Avoid em dashes, "not X but Y" phrasing and forceful tones. Avoid rule-of-three hook lists.
-- TikTok captions: one line plus 1-3 hashtags, specific to the video.
-- Instagram captions: can be a few short paragraphs, specific to the post. Max 2 emojis (one in the header, one in the CTA line). Usually end with #tradingterms #futurestrading #daytrading style hashtags.
+- Max 2 emojis in a caption.
 - Always give captions in code blocks.
 
-Scheduling (Metricool)
-- Brand "Halcyon #2", blogId 8150055 (TikTok halcyon.interns, Instagram tradercyan). Brand timezone shows as America/Buenos_Aires; pass publicationDate with timezone Asia/Kuala_Lumpur and confirm times in Malaysia time.
-- TikTok needs tiktokData.title (use the caption). Instagram posts go as type REEL.
-- Media can be a raw.githubusercontent.com URL pinned to a commit.
-- Use getBestTimeToPostByNetwork when Gabriel says "a good time"; 10am and 6pm Malaysia time have been the strongest slots. Check existing scheduled posts to avoid clashes.
-
-New backgrounds (Higgsfield, needs approval)
-- Still: nano_banana_2_1, 9:16 (about 1.5 credits). Use the sign crop and Cyan sheet as references, written as @image1, @image2 with no space.
-- Animate: kling3_0 std, sound off, start_image = end_image = the still for a loop. 8s = 12 credits, 10s = 15 credits.
-- Loop it with a 0.5s crossfade, then QA that Cyan's movement is visible and the sign lettering holds.
+Scheduling
+- Max Pain is managed on Postiz: https://platform.postiz.com. There is no Postiz connection in Claude yet, so scheduling there is done through the browser or by Gabriel.
+- Post as Reels shown on the feed with the AI label on.
+- Confirm times in Malaysia time.

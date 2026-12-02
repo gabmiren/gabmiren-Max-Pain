@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cyan AI Character – Asset Board</title>
+<title>Max Pain – Asset Board</title>
 <style>
   :root {
     --bg: #07090c; --panel: #0f1318; --line: #1d242c; --text: #e8eef2;
-    --muted: #8a97a3; --accent: #00fbf4; --warn: #f4b740;
+    --muted: #8a97a3; --accent: #e8b923; --warn: #9aa7b3;
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: radial-gradient(circle at 20% -10%, #0b2a2c 0%, var(--bg) 45%);
+    margin: 0; background: radial-gradient(circle at 20% -10%, #2a2210 0%, var(--bg) 45%);
     color: var(--text); font: 15px/1.5 "Inter", system-ui, -apple-system, sans-serif; min-height: 100vh;
   }
   header { padding: 40px 32px 16px; max-width: 1200px; margin: 0 auto; }
@@ -34,8 +34,8 @@
   .role { color: var(--muted); font-size: 13px; }
   .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
   .pill { font-size: 11px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); text-transform: uppercase; letter-spacing: 0.06em; }
-  .pill.locked { color: var(--accent); border-color: rgba(0,251,244,0.35); }
-  .pill.draft { color: var(--warn); border-color: rgba(244,183,64,0.35); }
+  .pill.locked { color: var(--accent); border-color: rgba(232,185,35,0.35); }
+  .pill.draft { color: var(--warn); border-color: rgba(154,167,179,0.35); }
   button {
     background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 8px;
     padding: 5px 10px; font: inherit; font-size: 12px; cursor: pointer;
@@ -49,8 +49,8 @@
 </head>
 <body>
 <header>
-  <h1><span>Cyan</span> asset board</h1>
-  <p class="sub">Every locked asset, in the order it gets sent to the video model. Copy a link to paste into Higgsfield, Seedance or Claude.</p>
+  <h1><span>Max Pain</span> asset board</h1>
+  <p class="sub">Every locked asset, in the order it gets sent to the video model. Copy a link to paste into Treg, Higgsfield or Claude.</p>
 </header>
 <main id="board"></main>
 <script>

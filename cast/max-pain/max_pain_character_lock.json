@@ -1,0 +1,259 @@
+{
+  "prompt_id": "max_pinstripe_broker_locked_v1",
+  "prompt_language": "en",
+  "critical_constraints": [
+    "HAIR: bleached yellow-blond, short, pushed up and back in uneven stiff spikes, darker dirty-blond at the sides; never neat, never brown, never long",
+    "BEARD: chin-strap goatee dyed bright yellow along the jaw and under the chin, no moustache, clean upper lip and cheeks",
+    "NOSE: tip and bridge flushed pink-red, clearly redder than the rest of the face",
+    "FACE: ordinary ruddy man of 40, forehead lines, crow's feet, uneven yellowish teeth; never handsome, never smoothed",
+    "BODY: stocky, short, round protruding belly stretching the tank top; never slim, never muscular",
+    "OUTFIT: oversized black double-breasted pinstripe suit worn open over a white ribbed tank top, red suspenders with thin navy stripes and brass clips; no dress shirt, no tie",
+    "FEET: white socks with black leather loafers",
+    "PROP: gold-cased smartphone with a shattered screen, always the same phone",
+    "LOOK: comedic low-rent broker, sweaty and wound up, not a model and not a businessman stock photo",
+    "MEDIUM: must read as an unretouched smartphone photo, never as a render or retouched photo"
+  ],
+  "negative_prompt": [
+    "ultra-detailed, hyper-detailed, 8K, 4K, masterpiece, best quality, ultra-realistic, photorealistic render, sharp focus, crisp, intricate details",
+    "oversharpened, high clarity, HDR, high micro-contrast, glowing skin, luminous, radiant, dreamy glow, soft glow bloom",
+    "flawless skin, poreless, smooth skin, perfect skin, porcelain, waxy, airbrushed, retouched, plastic skin",
+    "perfect symmetry, perfect teeth, white teeth, perfect hair, every strand defined, shiny hair highlights",
+    "pristine clothing, wrinkle-free fabric, tailored fit, perfectly even background, studio perfection",
+    "stock photo, advertising photo, magazine cover, professional retouching, corporate headshot",
+    "handsome, model, slim, athletic, muscular, tall, young, teenager",
+    "brown hair, black hair, grey hair, long hair, neat side part, full beard, moustache, stubble on cheeks, natural-colored beard",
+    "dress shirt, tie, bow tie, waistcoat, t-shirt with print, belt, plain suit without stripes, grey suit, blue suit",
+    "glasses, sunglasses, hat, earrings, necklace, watch, rings, bracelet, bag, tattoos",
+    "new phone, uncracked phone, black phone case, landline handset, headset",
+    "second person, crowd, text, logos, subtitles, watermark",
+    "extra fingers, missing fingers, fused fingers, deformed hands, extra arms",
+    "illustration, 3D render, CGI, painting, cartoon"
+  ],
+  "subject": {
+    "count": 1,
+    "gender": "male",
+    "ethnicity": "not specified; fair ruddy skin",
+    "apparent_age": "40",
+    "attractiveness_level": "ordinary, deliberately unglamorous",
+    "height_impression": "short, about 165 cm",
+    "build": "stocky, narrow sloping shoulders hidden by an oversized jacket, thick forearms, round protruding belly, short legs",
+    "posture": "upright, chest and belly forward, shoulders hunched up toward the ears",
+    "weight_distribution": "even on both feet, feet 25 cm apart, toes pointing slightly outward"
+  },
+  "face": {
+    "shape": "wide oval with full cheeks",
+    "length_width_ratio": "1.25 to 1",
+    "forehead": "high, receding at both temples, 4 horizontal creases raised by the brows",
+    "cheekbones": "low, padded, no visible hollow",
+    "midface": "full, flushed",
+    "jaw": "soft and rounded, hidden by the goatee",
+    "chin": "rounded, covered by yellow beard",
+    "philtrum": "medium, clean-shaven",
+    "eye_spacing": "average",
+    "asymmetry": "his left brow sits 3 mm higher than his right; mouth pulls wider on his left side",
+    "skin": {
+      "tone": "fair pink-beige, hex #D9A58F",
+      "undertone": "pink-red",
+      "texture": "visible pores on nose and cheeks, fine lines at the outer eye corners, deep nasolabial folds",
+      "color_variation": "red nose tip and bridge hex #C9566A, blotchy pink on cheeks and ears, paler forehead",
+      "shine_zones": "light oily shine on forehead and nose tip",
+      "blemishes": "2 small red spots on his right cheek",
+      "freckles": "faint scattered freckles across the forehead and temples",
+      "moles": "none",
+      "sweat": "light sheen at the hairline"
+    },
+    "eyes": {
+      "type": "hooded, deep-set",
+      "shape": "round when widened",
+      "tilt": "level",
+      "size": "medium, appearing large because fully widened",
+      "height_width_ratio": "0.55",
+      "lid": "upper lid retracted, white visible above the iris",
+      "aperture": "100 percent open, bulging",
+      "blink_state": "open",
+      "smile_behavior": "no smile; lower lids tensed",
+      "iris_color": "pale blue, hex #7FA6C4",
+      "liner": "none",
+      "eyeshadow": "none",
+      "lashes": "short, pale blond, nearly invisible",
+      "under_eye": "slight puffiness, pinkish"
+    },
+    "eyebrows": {
+      "shape": "straight, thin, angled down toward the nose in a scowl",
+      "position": "pulled low over the inner eye, raised at the outer end",
+      "thickness": "thin",
+      "color": "pale blond, hex #D8C27A",
+      "texture": "sparse, a few stray hairs"
+    },
+    "nose": {
+      "bridge": "medium height, straight",
+      "tip": "rounded, bulbous, flushed pink-red",
+      "nostrils": "medium width, slightly flared"
+    },
+    "mouth": {
+      "lip_shape": "thin upper lip, medium lower lip, both pulled back off the teeth",
+      "lip_ratio": "1 to 1.6",
+      "lip_color": "dull pink, hex #B5626A",
+      "lip_finish": "dry",
+      "opening": "18 mm, jaw clenched",
+      "visible_teeth": "8 upper and 8 lower, clenched together, uneven, yellowish hex #E3D39A",
+      "tongue": "not visible"
+    },
+    "makeup": {"foundation": "none", "blush": "none", "highlighter": "none", "contour": "none"},
+    "ears": {"left": "covered by the phone and his left hand", "right": "fully visible, flushed pink, lobe attached"}
+  },
+  "hair": {
+    "color": "bleached yellow-blond, hex #E6D68A",
+    "highlight_color": "pale platinum at the tips, hex #F2EBC0; dirty-blond roots at the sides, hex #A8935A",
+    "length": "4 cm on top, 1.5 cm at the sides",
+    "texture": {"roots": "stiff with product", "mids": "coarse, dry from bleach", "ends": "pointed uneven spikes"},
+    "density": "medium, thinning at both temples",
+    "volume": "top stands 4 cm up and leans back; sides flat",
+    "cut": "short back and sides, longer top pushed up and back",
+    "fringe": "none, hairline fully exposed",
+    "part": "none",
+    "crown": "spiky, uneven",
+    "placement": {"left_shoulder": "not touching", "right_shoulder": "not touching"},
+    "behind_ears": {"left": "hair does not reach the ear", "right": "hair does not reach the ear"},
+    "imperfections": "clumped spikes of different heights, 3 stray tufts sticking out above his right temple, patchy bleach with darker sides",
+    "shine": "matte, dry",
+    "facial_hair": "chin-strap goatee 2.5 cm long following the jawline from ear level down under the chin, dyed bright yellow hex #E8B923, slightly darker orange at the roots, wiry; no moustache, cheeks clean"
+  },
+  "neck": "short and thick, mostly hidden by the beard and jacket collar",
+  "hands": {
+    "front_hand": "both visible; his right hand raised as a fist, his left hand holding the phone",
+    "nails": {"length_mm": "1", "shape": "short square", "color": "natural, unpolished"},
+    "rings": {"left_hand": "none", "right_hand": "none"},
+    "fingers": "thick short fingers; right fist tightly closed with the thumb across the index finger; left hand wrapped around the phone with four fingers on its back"
+  },
+  "jewelry": {"necklace": "none", "bracelet": "none", "earrings": "none", "watch": "none", "other": "none"},
+  "accessories": {
+    "glasses": "none",
+    "headwear": "none",
+    "bag": "none",
+    "other": "smartphone in a gold metallic bumper case hex #C9A24B, glass shattered in a spiderweb pattern from the lower third, held flat against his left ear"
+  },
+  "body_marks": {"tattoos": "none", "moles": "none", "scars": "none"},
+  "outfit": {
+    "top": {
+      "item": "double-breasted suit jacket worn fully open over a ribbed sleeveless tank top",
+      "color": "jacket black hex #17161A with thin off-white pinstripes hex #CFCBC2 spaced 1.5 cm apart; tank top white hex #EDEBE6",
+      "fabric": "jacket soft brushed wool-blend, slightly fuzzy and dusty; tank top thin ribbed cotton",
+      "fit": {"shoulders": "2 sizes too large, shoulder seams drooping 4 cm past the shoulders", "chest": "loose, hanging open 30 cm", "waist": "hangs straight to mid-thigh"},
+      "neckline": "tank top deep scoop sitting 8 cm below the collarbones; wide peak lapels on the jacket",
+      "sleeves": "jacket sleeves reach the knuckles when arms hang, 4 black buttons on each cuff",
+      "construction": "6 black front buttons in two columns, flap pockets at hip level",
+      "hem": "jacket hem at mid-thigh; tank top hem tucked over the waistband under the belly",
+      "tuck": "tank top tucked into the trousers",
+      "skin_gap": "no",
+      "logo": "none",
+      "wrinkles": "jacket creased at both elbows and across the back of the shoulders; tank top stretched tight over the belly with horizontal pull lines",
+      "wear": "lint and dust on the jacket, tank top faintly dingy with one small orange stain 3 cm right of the navel",
+      "suspenders": "4 cm wide red elastic hex #C8102E with two thin navy stripes hex #1B1F3B, running from the shoulders under the jacket to brass clips hex #B08D3A at the waistband, one strap each side of the belly"
+    },
+    "bottom": {
+      "item": "pleated suit trousers matching the jacket",
+      "color": "black hex #17161A with off-white pinstripes",
+      "fabric": "same brushed wool-blend",
+      "fit": "baggy through the thigh and leg, too long",
+      "rise": "high, waistband sitting under the belly",
+      "details": "front crease lost, cuffs pooling at the ankle",
+      "wrinkles": "bunched at the knees and stacked at the ankles"
+    },
+    "belt": "none",
+    "shoes": "black leather slip-on loafers hex #121212, scuffed toes, worn with white ribbed crew socks hex #F2F2F0 visible for 5 cm"
+  },
+  "pose": {
+    "stance": "standing, facing the camera",
+    "legs": "straight, feet 25 cm apart",
+    "body_orientation": "torso square to the camera",
+    "shoulder_tilt": "his left shoulder 3 cm higher",
+    "head": "turned 10 degrees toward his left, tilted 5 degrees toward the phone",
+    "gaze": "eyes cut hard to his left, 35 degrees off-lens, at nothing in frame",
+    "right_arm": "upper arm out to the side at 60 degrees, elbow bent 70 degrees, fist at shoulder height 20 cm in front of the shoulder",
+    "left_arm": "elbow raised to shoulder height and bent sharply, hand pressing the phone to his left ear",
+    "gesture_meaning": "furious phone argument, shaking a fist",
+    "moment": "caught mid-shout"
+  },
+  "expression": {
+    "mouth": "lips peeled back, teeth clenched",
+    "eyes": "bulging, glaring sideways",
+    "brows": "inner ends pulled down, outer ends raised",
+    "cheeks": "bunched upward",
+    "smile_symmetry": "not a smile; grimace wider on his left",
+    "emotion": "comic rage",
+    "intensity": "9 out of 10"
+  },
+  "scene": {
+    "location": "corner of a narrow apartment building corridor",
+    "background": "cream plaster wall hex #E4DCCB directly behind him",
+    "background_texture": "lightly textured plaster with scuffs and one hairline crack",
+    "background_variation": "darker dirty patches near the floor",
+    "background_distance": "20 cm behind his back",
+    "props": "window with white horizontal blinds at frame left; corridor receding at frame right with two closed doors and one lit flush-mount ceiling light",
+    "floor": "brown-grey low-pile commercial carpet hex #5B4E4A, dark brown baseboard hex #3A2B26",
+    "visible_edges": "wall corner at frame right, window frame at frame left"
+  },
+  "lighting": {
+    "key": "soft daylight through the blinds from frame left at head height, 1 m away",
+    "fill": "warm ceiling fixture in the corridor at frame right, weak, ratio 3 to 1",
+    "background_light": "same daylight spilling on the wall",
+    "hair_light": "none",
+    "shadows": "soft, falling toward frame right, faint shadow of the body on the wall",
+    "color_temperature": "mixed: 5600 K daylight on his right side, 3000 K tungsten in the corridor",
+    "clipping": "blinds slightly blown out, ceiling light clipped",
+    "catchlights": "small rectangular window reflection at 10 o'clock in both eyes"
+  },
+  "camera": {
+    "capture_pipeline": "smartphone rear camera, 26 mm equivalent, f/1.8, auto exposure, HEIC converted to JPEG",
+    "camera_height": "150 cm, tilted down 10 degrees",
+    "subject_distance": "1.8 m",
+    "shot_type": "full body",
+    "crop_top": "20 cm above the hair",
+    "crop_bottom": "5 cm below the shoes",
+    "subject_position": "centered",
+    "headroom": "4 percent",
+    "lead_room": "none",
+    "angle": "slightly high, front",
+    "horizon_tilt": "0 degrees",
+    "lens": "wide phone lens",
+    "lens_distortion": "mild wide-angle stretch, head slightly large relative to the feet",
+    "aperture": "f/1.8",
+    "shutter": "1/60",
+    "iso": "250",
+    "focus": "on the face",
+    "depth_of_field": "deep, corridor readable",
+    "sharpness": "no sharpening, low micro-contrast, phone-level softness",
+    "motion": "slight blur on the raised fist",
+    "noise": "fine luminance noise in the jacket and carpet"
+  },
+  "color_grading": {
+    "style": "ungraded phone photo",
+    "saturation": "moderate",
+    "contrast": "low to medium",
+    "black_level": "slightly lifted",
+    "white_balance": "neutral with a warm cast in the corridor",
+    "palette": ["#17161A", "#EDEBE6", "#C8102E", "#E6D68A", "#E8B923", "#E4DCCB", "#5B4E4A", "#C9A24B"]
+  },
+  "style": {
+    "medium": "real photograph: smartphone snapshot",
+    "genre": "candid comedic character portrait",
+    "realism": "unretouched, unpolished, true-to-life, no idealization",
+    "overall_vibe": "washed-up small-time broker losing an argument on a broken phone"
+  },
+  "output": {"aspect_ratio": "9:16", "resolution": "1440x2560", "orientation": "portrait", "num_images": 1},
+  "generation_params": {
+    "seed": 20261120,
+    "guidance_scale": 4,
+    "steps": 28,
+    "sampler": "DPM++ 2M Karras",
+    "reference_image": "character.jpg",
+    "note_to_model": "critical_constraints override any default beauty or quality bias. Follow every field literally; do not add, remove, beautify, sharpen or reinterpret any attribute. Anything not described does not exist in the image."
+  },
+  "post_processing": {
+    "step_1": "mild noise-reduction smear in the shadows",
+    "step_2": "very faint edge halo",
+    "step_3": "re-export JPEG quality 85"
+  },
+  "video_identity_block": "The man in @image1: stocky, short, about 40, round belly. Bleached yellow-blond hair pushed up in uneven spikes with darker sides, bright yellow chin-strap goatee with no moustache, flushed red nose, pale blue eyes, uneven yellowish teeth. Oversized black double-breasted pinstripe suit worn open over a white ribbed tank top, red suspenders with navy stripes and brass clips, white socks, black loafers. Carries a gold-cased smartphone with a shattered screen. Same face, hair, beard and outfit in every shot."
+}

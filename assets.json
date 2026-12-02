@@ -1,138 +1,61 @@
 {
-  "project": "Cyan AI Character",
+  "project": "Max Pain AI Character",
   "repo": "gabmiren/gabmiren-cyan-ai-character",
   "branch": "main",
   "groups": [
     {
-      "id": "keyframe",
-      "title": "1. First keyframe",
-      "note": "The still the video starts from. Sets light, framing and position. Check it hardest.",
+      "id": "cast",
+      "title": "1. Cast",
+      "note": "Master references. Every scene still is generated from these. The lock JSON is the written description used in prompts.",
       "assets": [
         {
-          "name": "01 AI roadmap – first keyframe (master)",
-          "path": "keyframes/01-ai-roadmap/keyframe-01-master.png",
+          "name": "Max Pain master reference (v2)",
+          "path": "cast/max-pain/char_max_master_v2.jpg",
           "type": "image",
           "status": "locked",
-          "role": "Start frame for all four Seedance clips: Cyan seated in home office (day), mic in hand"
+          "role": "Character reference, send as @image1: face, hair, goatee, pinstripe suit, suspenders, cracked gold phone"
+        },
+        {
+          "name": "Max Pain character lock (JSON)",
+          "path": "cast/max-pain/max_pain_character_lock.json",
+          "type": "file",
+          "status": "locked",
+          "role": "Written lock for prompts: critical constraints, negative prompt and the video identity block"
+        },
+        {
+          "name": "Chad master reference (v1)",
+          "path": "cast/chad/char_chad_master_v1.jpg",
+          "type": "image",
+          "status": "locked",
+          "role": "Second character reference: muscular, tanned, slick dark hair, graphic tee, leather trousers, penthouse trading office"
         }
       ]
     },
     {
-      "id": "cast",
-      "title": "2. Cast",
-      "note": "One sheet per person: clean face + headless outfit front/back. Detail close-ups sit beside the master.",
+      "id": "props",
+      "title": "2. Props",
+      "note": "Objects the scripts use. Keep the same prop image across episodes.",
       "assets": [
         {
-          "name": "Cyan – character sheet (master)",
-          "path": "cast/cyan/cyan-sheet-master.png",
+          "name": "Max's car (v2)",
+          "path": "props/cars/prop_car_max_v2.jpg",
           "type": "image",
           "status": "locked",
-          "role": "Character reference: face, outfit front and back"
+          "role": "Beat-up light blue hatchback, cracked windscreen, duct-taped bumper, at a gas station in the rain"
+        },
+        {
+          "name": "Chad's car (v1)",
+          "path": "props/cars/prop_car_chad_v1.jpg",
+          "type": "image",
+          "status": "locked",
+          "role": "White supercar with black wheels and wing, at a gas station in the rain"
         }
       ]
     },
     {
       "id": "sets",
       "title": "3. Sets",
-      "note": "Empty location plates. Extra angles of the same room so the camera can turn.",
-      "assets": [
-        {
-          "name": "Trading desk – front angle, night (master)",
-          "path": "sets/trading-desk/desk-front-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: Halcyon office, desk and monitors, city at night"
-        },
-        {
-          "name": "Corner office – daytime (master)",
-          "path": "sets/corner-office/corner-office-day-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: glass-walled executive office, overcast city view, walnut desk"
-        },
-        {
-          "name": "Trading floor – night (master)",
-          "path": "sets/trading-floor/trading-floor-night-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: rows of multi-monitor desks, central walkway, city lights at the far end"
-        },
-        {
-          "name": "Boardroom – night (master)",
-          "path": "sets/boardroom/boardroom-night-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: long walnut table, chart on wall screen, cyan cove lighting, city at night"
-        },
-        {
-          "name": "Home office – day (master)",
-          "path": "sets/home-office/home-office-day-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: seated talking-head setup, plain warm grey wall, window light from the left"
-        },
-        {
-          "name": "Home office – night (master)",
-          "path": "sets/home-office/home-office-night-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Location reference: same room and angle as day, lit by the brass desk lamp"
-        }
-      ]
-    },
-    {
-      "id": "props",
-      "title": "4. Props",
-      "note": "Only objects the script uses, one reference each.",
-      "assets": [
-        {
-          "name": "Handheld wireless mic (master)",
-          "path": "props/mic/mic-master.png",
-          "type": "image",
-          "status": "locked",
-          "role": "Prop reference: small black creator mic, mesh grille, teal status light, USB-C base"
-        }
-      ]
-    },
-    {
-      "id": "voice",
-      "title": "5. Voice",
-      "note": "Cyan's voice sample plus pronunciation clips (e.g. \"Halcyon\"). No video generation without these.",
-      "assets": [
-        {
-          "name": "01 AI roadmap – Clip 1 hook (Sterling)",
-          "path": "voice/01-ai-roadmap/clip1-hook.mp3",
-          "type": "audio",
-          "status": "locked",
-          "role": "Voice reference for the matching Seedance clip"
-        },
-        {
-          "name": "01 AI roadmap – Clip 2 prompting (Sterling)",
-          "path": "voice/01-ai-roadmap/clip2-prompting.mp3",
-          "type": "audio",
-          "status": "locked",
-          "role": "Voice reference for the matching Seedance clip"
-        },
-        {
-          "name": "01 AI roadmap – Clip 3 Claude Code + skills (Sterling)",
-          "path": "voice/01-ai-roadmap/clip3-claude-code-skills.mp3",
-          "type": "audio",
-          "status": "locked",
-          "role": "Voice reference for the matching Seedance clip"
-        },
-        {
-          "name": "01 AI roadmap – Clip 4 agents + CTA (Sterling)",
-          "path": "voice/01-ai-roadmap/clip4-agents-cta.mp3",
-          "type": "audio",
-          "status": "locked",
-          "role": "Voice reference for the matching Seedance clip"
-        }
-      ]
-    },
-    {
-      "id": "plan",
-      "title": "6. Shooting plan",
-      "note": "Camera, lens, movement, light and action, written with Claude. Moderate length.",
+      "note": "Empty location plates, added as locations get locked.",
       "assets": []
     }
   ]
