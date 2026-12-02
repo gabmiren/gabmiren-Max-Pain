@@ -14,6 +14,21 @@ All three went out through Metricool as Reels, shown on the feed, with the AI la
 
 The 1080p files are in the Higgsfield library and have not been copied into this repo or the Drive "videos" folder yet.
 
+## Ep 2 Just relax (built 2 Dec 2026)
+
+Max goes all in, Chad tells him to relax, one giant red candle wipes him out, the room floods red and Chad says "Ooof." Built from the Unc Trader "Just relax" handover, recast with Max as the trader and Chad as the mentor, in Max's phone-photo look.
+
+- Stills: made by Gabriel in Gemini, in episodes/02-just-relax/stills/ (still 4 is the blank monitor for the code chart; end card and cover built in code).
+- Clips: MAGI-2 on Higgsfield, 1080p, sound on, seed 20261120. 4 + 4 + 5 + 5 s = 45 credits, all four first take.
+  - c1 Max sweating: hf job 68f9430d
+  - c2 Chad "All right, just relax.": hf job e65dc78c
+  - c3 Max "Okay." then the stare: hf job 392505c7
+  - c4 red snap and Chad "Ooof." (start still 1, end still 5): hf job 2b8d74ba
+- Chart: episodes/02-just-relax/kit/tools/make_chart_max.py (screen box re-measured for the flat monitor).
+- Edit: built in the Higgsfield sandbox with kit/tools/build_episode.py at 1080x1920, then 1.1x speed with the music added at normal speed. Night grade on the blue shots, dip to black after the red, end card fade in. Captions in Montserrat ExtraBold, timed from the transcript of the finished cut.
+- Final: max_pain_just_relax_v2.mp4, 17.3 s, on Higgsfield: https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/45f1cf55-2031-4ab5-85dc-9f968d797821.mp4
+- Status: ready, not scheduled yet.
+
 ## Scene stills, Day in the Life
 
 First frames each clip was animated from, in the order of the final video. Saved in the Higgsfield library.
