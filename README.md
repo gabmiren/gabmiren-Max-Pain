@@ -2,9 +2,9 @@
 
 Locked assets and context for Max Pain, the AI trading character behind Instagram @maxpaintrading. Unbranded: no client logos, signs or brand colours.
 
-Board: https://gabmiren.github.io/gabmiren-cyan-ai-character/
+Board: https://gabmiren.github.io/gabmiren-Max-Pain/ (only if GitHub Pages is turned on)
 
-Pivot note (2 Dec 2026): this repo used to hold the Cyan character project. All Cyan-era files were removed on 2 Dec 2026 and the repo now belongs to Max Pain. The old files are still in git history (last Cyan commit: 15b381b). The repo name still says "Cyan" until it is renamed in GitHub settings.
+Pivot note (2 Dec 2026): this repo used to hold the Cyan character project. All Cyan-era files were removed on 2 Dec 2026 and the repo now belongs to Max Pain. The old files are still in git history (last Cyan commit: 15b381b). The repo was renamed from gabmiren-Cyan-AI-Character to gabmiren-Max-Pain on 2 Dec 2026.
 
 ## Who is Max Pain
 

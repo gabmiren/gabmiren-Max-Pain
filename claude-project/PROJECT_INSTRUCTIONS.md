@@ -12,7 +12,7 @@ How to work
 - Show stills before animating, and the 480p cut before upscaling.
 - In AI clips, objects must not vanish or morph mid-shot. Check object continuity frame by frame around every hand and object interaction before delivering.
 
-Assets (GitHub repo gabmiren/gabmiren-Cyan-AI-Character, name not changed yet)
+Assets (GitHub repo gabmiren/gabmiren-Max-Pain, renamed from gabmiren-Cyan-AI-Character)
 - Max master reference: cast/max-pain/char_max_master_v2.jpg (send as @image1).
 - Character lock: cast/max-pain/max_pain_character_lock.json. Use its critical_constraints and negative_prompt for stills, and paste its video_identity_block into every video prompt.
 - Chad master: cast/chad/char_chad_master_v1.jpg.
@@ -43,6 +43,6 @@ Copy style
 - Always give captions in code blocks.
 
 Scheduling
-- Max Pain is managed on Postiz: https://platform.postiz.com. There is no Postiz connection in Claude yet, so scheduling there is done through the browser or by Gabriel.
+- Max Pain is managed on Postiz (https://platform.postiz.com), connected to Claude. Use the Postiz tools. The Max Pain channel is Instagram (instagram-standalone), integration id cmx4sgzhc01iss907rg8cpy9l, upload media from a public URL, then schedule. Check existing posts first to avoid clashes.
 - Post as Reels shown on the feed with the AI label on.
 - Confirm times in Malaysia time.
