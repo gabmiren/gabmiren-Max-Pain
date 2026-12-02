@@ -39,7 +39,7 @@ Max goes all in, Chad tells him to relax, one giant red candle wipes him out, th
 Recreation of a "This job is driving me crazy / Me at work" reel: Max leaning back in his chair, lazily scrolling his cracked gold phone while the trading monitors run. Genjutsu Lite on the Higgsfield site (Gabriel's free generation), driving video = the reference with its text removed, reference images = locked Ep 3 still + Max master + monitor still (no Chad image). Text: "Bro, trading is so stressful" (top) and "Me while trading:" (over his chest), Montserrat ExtraBold white with black outline, in the reference's positions.
 
 - Final: episodes/03-me-at-work/final/max_pain_me_while_trading_v1.mp4, 13.9 s, 720x1280, cost 0 credits.
-- Status: ready, not scheduled yet.
+- Scheduled: Postiz, Instagram @maxpaintrading, Wed 2 Dec 2026 11:00 PM MYT (15:00 UTC), post id cmx60phjw01utrs07nvt4rq92, AI label on. Caption: "Trading isn't for the weak. Genuinely stressful!" + #trading #daytrading #tradingmemes
 
 ## Scene stills, Day in the Life
 
