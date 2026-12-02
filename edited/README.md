@@ -29,6 +29,8 @@ Max goes all in, Chad tells him to relax, one giant red candle wipes him out, th
 - v2 (first end card, Still 5 with text), 17.3 s: https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/45f1cf55-2031-4ab5-85dc-9f968d797821.mp4
 - Final: max_pain_just_relax_v3.mp4, 17.75 s. New end card: side-angle still of the giant red candle bursting out of the screen and through the floor (Gabriel, Gemini), held 0.5 s longer. https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/d90f4b6f-3466-414d-907b-7e4e28f20422.mp4
 - v4 (saxophone bgm, Gabriel's track kit/music/saxophone.mp3, from 0s, +3.3 dB so it sits at the old track's level, same duck and 1.5 s fade): https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/37cc706e-56d1-475b-b7ff-d7c5b5438548.mp4
+- v5b (audio fix, current): the +9 dB clip gains from the Unc kit were pushing the MAGI-2 dialogue 7 to 9 dB over full scale into the limiter, so "All right, just relax." sounded loud and squashed. Now: Chad's clips EQ'd (cut 550 Hz, +5 dB at 3.2 kHz, +3 dB shelf at 7 kHz) and compressed, Max's "Okay." lightly EQ'd, all three lines levelled to about -14 LUFS under the limiter, final peak kept at -2.1 dBFS. Caption timing for "All right," fixed from the waveform (speech starts 1.80 s into clip 2, Whisper had it 0.6 s early). https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/924869a3-a7a8-4af9-8759-a07cab3af1d9.mp4
+- Lesson: MAGI-2 audio is much hotter than Gemini Omni Flash at 360p. Don't carry over clip gains from the Unc config; measure each line and level it, and time captions from the waveform rather than Whisper word times.
 - Status: ready, not scheduled yet.
 
 ## Scene stills, Day in the Life
