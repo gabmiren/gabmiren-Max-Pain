@@ -97,6 +97,10 @@ def render_page(p, idx):
 def render_clip(c, idx, hook=None):
     out = os.path.join(TMP, f'seg{idx}.mp4')
     vf = f'scale={W}:{H}:flags=lanczos,fps={FPS},eq=contrast=1.03:saturation=1.02'
+    if c.get('zoom'):
+        z = c['zoom']; fx, fy = c.get('focus', [0.5, 0.5])
+        vf = (f"crop=iw/{z}:ih/{z}:'min(max(iw*{fx}-iw/{z}/2,0),iw-iw/{z})':'min(max(ih*{fy}-ih/{z}/2,0),ih-ih/{z})',"
+              + vf)
     inputs = f'-ss {c["in"]} -t {c["dur"]} -i {os.path.join(ROOT, c["src"])}'
     if hook:
         sh(f'ffmpeg -v error -y {inputs} -i {hook} -filter_complex "[0:v]{vf}[v];[v][1:v]overlay=0:0,format=yuv420p[o]" '
@@ -113,6 +117,15 @@ def main():
         starts.append(t)
         if s['type'] == 'clip':
             segs.append(render_clip(s, i, hook if s.get('hook') else None))
+        elif s['type'] == 'flip2d':
+            from build_flip import render_flip
+            fdir = os.path.join(TMP, f'flip{i}')
+            render_flip(os.path.join(ROOT, s['a']), os.path.join(ROOT, s['b']), s['poly'], s['zoom'], s['focus'],
+                        s['dur'], s['t0'], s['turn'], fdir, FPS)
+            out = os.path.join(TMP, f'seg{i}.mp4')
+            sh(f'ffmpeg -v error -y -framerate {FPS} -i {fdir}/%04d.jpg -f lavfi -i anullsrc=r=48000:cl=stereo '
+               f'-vf "noise=alls=5:allf=t,format=yuv420p" -t {s["dur"]} -c:v libx264 -preset medium -crf 16 -c:a aac -shortest {out}')
+            segs.append(out)
         else:
             segs.append(render_page(s, i))
         t += s['dur']
