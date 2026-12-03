@@ -62,3 +62,7 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 
 - Day in the Life, including every test and revision: $10.80 on Treg plus 6.74 Higgsfield credits.
 - New Whip and Ep 1 Gas Station upscales: Higgsfield credits only. Ep 1 was 5.69 credits.
+
+
+## Ep 4 "pov: you check bros trading journal" (3 Dec 2026)
+- v1: Max reads Chad's "trading journal", every page is a taped-in flex photo (cash fan, Chad on the white supercar, gold watch), then Max grimaces while Chad nods proudly. 8.8 s. Stills in Google Flow (Nano Banana, free), two clips in Flow Omni 1.2 Flash at 720p, 4 s each (24 Flow credits). Pages animated in the edit (episodes/04-trading-journal/kit/build.py). Vine boom, bruh and fah on each page, sax under. Car badge removed from page 2. Not posted yet. File: episodes/04-trading-journal/final/max_pain_trading_journal_v1.mp4

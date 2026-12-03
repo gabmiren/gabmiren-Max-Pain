@@ -1,0 +1,113 @@
+{
+ "out": "max_pain_trading_journal_v4.mp4",
+ "hook": {
+  "text": "pov: you check bros trading journal",
+  "size": 66,
+  "max_w": 920,
+  "y": 200,
+  "stroke": 6
+ },
+ "punch": {
+  "from": 1.12,
+  "dur": 0.18
+ },
+ "push_per_s": 0.035,
+ "shake_px": 5,
+ "shake_rot": 0.35,
+ "limit": 0.84,
+ "segments": [
+  {
+   "type": "clip",
+   "src": "clips/open.mp4",
+   "in": 0.6,
+   "dur": 1.4,
+   "hook": true,
+   "gain_db": 10
+  },
+  {
+   "type": "page",
+   "img": "stills/page1.jpg",
+   "dur": 1.6,
+   "focus": [
+    0.53,
+    0.42
+   ],
+   "header": {
+    "text": "day 1",
+    "x": 0.36,
+    "y": 0.185,
+    "size": 120,
+    "rot": -3
+   },
+   "zoom": 1.35
+  },
+  {
+   "type": "page",
+   "img": "stills/page2.jpg",
+   "dur": 1.6,
+   "focus": [
+    0.53,
+    0.42
+   ],
+   "header": {
+    "text": "day 2",
+    "x": 0.37,
+    "y": 0.183,
+    "size": 120,
+    "rot": -2
+   },
+   "zoom": 1.35
+  },
+  {
+   "type": "page",
+   "img": "stills/page3.jpg",
+   "dur": 1.7,
+   "focus": [
+    0.53,
+    0.42
+   ],
+   "header": {
+    "text": "day 3",
+    "x": 0.35,
+    "y": 0.187,
+    "size": 120,
+    "rot": -4
+   },
+   "zoom": 1.35
+  },
+  {
+   "type": "clip",
+   "src": "clips/grimace.mp4",
+   "in": 0.7,
+   "dur": 2.5,
+   "gain_db": 10
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/vine-boom.mp3",
+   "seg": 1,
+   "offset": -0.06,
+   "gain_db": -2
+  },
+  {
+   "file": "sfx/Bruh.mp3",
+   "seg": 2,
+   "offset": -0.08,
+   "gain_db": 0
+  },
+  {
+   "file": "sfx/fah.mp3",
+   "seg": 3,
+   "offset": -0.25,
+   "gain_db": 7
+  }
+ ],
+ "music": {
+  "file": "sfx/saxophone.mp3",
+  "seg": 1,
+  "in": 0,
+  "gain_db": -1,
+  "fade_out": 0.6
+ }
+}
