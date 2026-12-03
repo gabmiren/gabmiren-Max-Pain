@@ -110,6 +110,39 @@ def render_clip(c, idx, hook=None):
            f'-c:v libx264 -preset medium -crf 16 -c:a aac {out}')
     return out
 
+
+FLASH = {-4: 0.06, -3: 0.32, -2: 0.58, -1: 0.76, 0: 0.86, 1: 0.7, 2: 0.52, 3: 0.35, 4: 0.2, 5: 0.1, 6: 0.04}
+
+def apply_flashes(src, times):
+    """White bloom flash centred on each cut, curve measured from the reference reel (about 12 frames)."""
+    import numpy as np, cv2
+    amt = {}
+    for t in times:
+        c = round(t * FPS)
+        for k, a in FLASH.items():
+            amt[c + k] = max(amt.get(c + k, 0), a)
+    out = os.path.join(TMP, 'flashed.mp4')
+    dec = subprocess.Popen(f'ffmpeg -v error -i {src} -f rawvideo -pix_fmt rgb24 -', shell=True, stdout=subprocess.PIPE)
+    enc = subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -i {src} -map 0:v -map 1:a '
+                           f'-c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -c:a copy {out}', shell=True, stdin=subprocess.PIPE)
+    i = 0
+    while True:
+        buf = dec.stdout.read(W * H * 3)
+        if len(buf) < W * H * 3:
+            break
+        a = amt.get(i, 0)
+        if a > 0:
+            fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3).astype(np.float32)
+            glow = cv2.GaussianBlur(fr, (0, 0), 18)
+            fr = np.maximum(fr, glow)  # bloom
+            bright = fr.mean() / 255
+            fr = fr * (1 + 2.6 * a * (1 - 0.75 * bright))  # exposure push, gentler on bright pages so the reveal stays readable
+            fr = fr + (255 - fr) * (a ** 1.6) * (0.75 - 0.35 * bright)
+            buf = fr.clip(0, 255).astype(np.uint8).tobytes()
+        enc.stdin.write(buf); i += 1
+    enc.stdin.close(); enc.wait(); dec.wait()
+    return out
+
 def main():
     hook = os.path.join(TMP, 'hook.png'); hook_png(CFG['hook']['text'], hook)
     segs, t, starts = [], 0.0, []
@@ -134,6 +167,8 @@ def main():
     open(lst, 'w').write(''.join(f"file '{p}'\n" for p in segs))
     nomusic = os.path.join(TMP, 'concat.mp4')
     sh(f'ffmpeg -v error -y -f concat -safe 0 -i {lst} -c:v libx264 -preset medium -crf 16 -c:a aac -ar 48000 {nomusic}')
+    if CFG.get('flashes'):
+        nomusic = apply_flashes(nomusic, [starts[f['seg']] + f.get('offset', 0) for f in CFG['flashes']])
     # audio mix: base track + sfx + music
     ins, fl, labels = [f'-i {nomusic}'], [], ['[0:a]']
     k = 1
@@ -151,7 +186,7 @@ def main():
                   f'adelay={int(at*1000)}|{int(at*1000)}[mu]')
         labels.append('[mu]'); k += 1
     fl.append(f'{"".join(labels)}amix=inputs={len(labels)}:normalize=0:duration=first,'
-              f'alimiter=limit={CFG["limit"]}:attack=2:release=60:level=disabled,atrim=end={total}[a]')
+              f'alimiter=limit={CFG["limit"]}:attack=1:release=60:level=disabled,aresample=192000,alimiter=limit={CFG["limit"]}:attack=1:release=40:level=disabled,aresample=48000,atrim=end={total}[a]')
     out = os.path.join(OUT, CFG['out'])
     sh(f'ffmpeg -v error -y {" ".join(ins)} -filter_complex "{";".join(fl)}" -map 0:v -map "[a]" -t {total} -c:v libx264 -preset medium -crf 17 -c:a aac -b:a 192k -movflags +faststart {out}')
     print('done', out, round(total, 2), 'starts', [round(x, 2) for x in starts])
