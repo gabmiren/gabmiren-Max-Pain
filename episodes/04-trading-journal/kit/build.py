@@ -104,9 +104,9 @@ def render_clip(c, idx, hook=None):
     inputs = f'-ss {c["in"]} -t {c["dur"]} -i {os.path.join(ROOT, c["src"])}'
     if hook:
         sh(f'ffmpeg -v error -y {inputs} -i {hook} -filter_complex "[0:v]{vf}[v];[v][1:v]overlay=0:0,format=yuv420p[o]" '
-           f'-map "[o]" -map 0:a -af "volume={c.get("gain_db",0)}dB" -ar 48000 -ac 2 -c:v libx264 -preset medium -crf 16 -c:a aac {out}')
+           f'-map "[o]" -map 0:a -af "volume={c.get("gain_db",0)}dB,apad,atrim=end={c["dur"]}" -frames:v {round(c["dur"]*FPS)} -ar 48000 -ac 2 -c:v libx264 -preset medium -crf 16 -c:a aac {out}')
     else:
-        sh(f'ffmpeg -v error -y {inputs} -vf "{vf},format=yuv420p" -af "volume={c.get("gain_db",0)}dB" -ar 48000 -ac 2 '
+        sh(f'ffmpeg -v error -y {inputs} -vf "{vf},format=yuv420p" -af "volume={c.get("gain_db",0)}dB,apad,atrim=end={c["dur"]}" -frames:v {round(c["dur"]*FPS)} -ar 48000 -ac 2 '
            f'-c:v libx264 -preset medium -crf 16 -c:a aac {out}')
     return out
 
@@ -117,10 +117,10 @@ def apply_flashes(src, times):
     """White bloom flash centred on each cut, curve measured from the reference reel (about 12 frames)."""
     import numpy as np, cv2
     amt = {}
-    for t in times:
+    for t, g in times:
         c = round(t * FPS)
         for k, a in FLASH.items():
-            amt[c + k] = max(amt.get(c + k, 0), a)
+            amt[c + k] = max(amt.get(c + k, 0), min(a * g, 1.0))
     out = os.path.join(TMP, 'flashed.mp4')
     dec = subprocess.Popen(f'ffmpeg -v error -i {src} -f rawvideo -pix_fmt rgb24 -', shell=True, stdout=subprocess.PIPE)
     enc = subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -i {src} -map 0:v -map 1:a '
@@ -168,7 +168,7 @@ def main():
     nomusic = os.path.join(TMP, 'concat.mp4')
     sh(f'ffmpeg -v error -y -f concat -safe 0 -i {lst} -c:v libx264 -preset medium -crf 16 -c:a aac -ar 48000 {nomusic}')
     if CFG.get('flashes'):
-        nomusic = apply_flashes(nomusic, [starts[f['seg']] + f.get('offset', 0) for f in CFG['flashes']])
+        nomusic = apply_flashes(nomusic, [(starts[f['seg']] + f.get('offset', 0), f.get('strength', 1.0)) for f in CFG['flashes']])
     # audio mix: base track + sfx + music
     ins, fl, labels = [f'-i {nomusic}'], [], ['[0:a]']
     k = 1
