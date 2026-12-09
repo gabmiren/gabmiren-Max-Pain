@@ -72,3 +72,8 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 - v5: removed the white flash on both page landings (kept the four on cuts), sax now starts at 0 s. File: episodes/04-trading-journal/final/max_pain_trading_journal_v5.mp4
 - v6: hook text moved down to eye level (centre at about a third of the frame), clear of both faces. File: episodes/04-trading-journal/final/max_pain_trading_journal_v6.mp4
 - v6 scheduled on Postiz for Instagram @maxpaintrading at 4 Dec 2026, 11:00 MYT (4 hours after the 7:00 first-post slot), feed Reel, AI label on, cover stills/cover.jpg. Caption "his journal is mostly vibes". Post id cmx7e7mzk02sdmf070627zv9g.
+
+## Anime test 1 "Panic" (9-10 Dec 2026)
+- Shot-for-shot remake of a reference reel ("you need to panic, stop sleeping, feel nervous and get rich now" text cards, same audio) with anime Chad v5. Stills: 13 free Nano Banana stills in Google Flow (project "Dec 09 - 15:16", folder flow-mcp-out/PanicChad). Five shots animated in Flow with Omni 1.2 Flash, 3 s at 720p (45 Flow credits); the rest are stills with digital push-ins. Text cards in Montserrat, wide tracking, white on black. 10.3 s.
+- v2: matched to the reference frame by frame: darker night grade on the opening shots, faster push-ins that settle before the cut, no movement on shots that are still in the ref, slightly heavier card text. File: episodes/anime-01-panic/final/panic_chad_v2.mp4
+- First post after Gabriel cleared every queued Max Pain post on Postiz (10 Dec 2026).
