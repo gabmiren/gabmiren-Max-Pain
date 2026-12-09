@@ -78,3 +78,9 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 - v2: matched to the reference frame by frame: darker night grade on the opening shots, faster push-ins that settle before the cut, no movement on shots that are still in the ref, slightly heavier card text. File: episodes/anime-01-panic/final/panic_chad_v2.mp4
 - First post after Gabriel cleared every queued Max Pain post on Postiz (10 Dec 2026).
 - Scheduled on Postiz for Instagram @maxpaintrading at 10 Dec 2026, 7:00 MYT (6 PM ET on 9 Dec), feed Reel, AI label on, cover frame at 9.4 s (showroom walk). Caption: "chad's trading psychology: panic until it works / me still panicking on my first day trading account". Post id cmxgccjf1041nls077oosjnq6.
+
+## Anime test 2 "How one trade changes everything" (10 Dec 2026)
+- Remake of a claymation reference reel with anime Chad v5 (now the account's main character), reference audio, 12.8 s.
+- Stills free in Flow; clips Omni 1.2 Flash 720p 3 s: subway, showroom, mall, plus the first punch and coffee (Miren account, 45 credits), then a rebuilt punch and a new "card declined" beat replacing the coffee (0xgabrielyao account, 18 credits).
+- Edit: dark Panic-style grade, hook box in the middle until the phone close-up (4.42 s), card close-up then face reaction, medium train shot, anime impact flash and shake on the punch, push-ins on every shot. The card briefly turned red in the clip and was recoloured black in the edit.
+- File: episodes/anime-02-one-trade/final/chad_one_trade_v5.mp4
