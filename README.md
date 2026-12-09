@@ -12,10 +12,15 @@ A washed-up small-time broker, about 40, stocky and short with a round belly. Bl
 
 The full written lock is `cast/max-pain/max_pain_character_lock.json`. Paste its `video_identity_block` into every video prompt and send `char_max_master_v2.jpg` as @image1.
 
+## Anime style test (Dec 2026)
+
+On 9 Dec 2026 the account started testing a flat 2D manhwa style modelled on @ashanissick (study: `research/ashanissick_style_study_2026-12-09.md` in the Claude Project). In this style Chad is the protagonist and Max is the fat, scruffy loser learning from him. The anime sheets are `cast/anime/char_chad_anime_sheet_v5.jpg` and `cast/anime/char_max_anime_sheet_v2.png`. Keep them apart from the realistic masters: anime scenes use only the anime sheets.
+
 ## Folders
 
 - `cast/max-pain/` Max master reference and the character lock JSON
 - `cast/chad/` Chad master reference (second character, Ep 1 Gas Station)
+- `cast/anime/` anime (manhwa) character sheets for the anime style test: Chad v5 and Max v2
 - `props/cars/` Max's car and Chad's car
 - `research/` trend pulls and account research
 - `edited/README.md` log of every finished and posted video

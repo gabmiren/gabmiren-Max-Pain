@@ -32,6 +32,27 @@
       ]
     },
     {
+      "id": "anime",
+      "title": "1b. Anime cast (style test, Dec 2026)",
+      "note": "Flat 2D manhwa versions for the anime pivot test modelled on @ashanissick. Chad is the protagonist here, Max the loser learning from him. Use these sheets only for anime content, never mixed with the realistic masters.",
+      "assets": [
+        {
+          "name": "Chad anime sheet (v5)",
+          "path": "cast/anime/char_chad_anime_sheet_v5.jpg",
+          "type": "image",
+          "status": "locked",
+          "role": "Anime protagonist: exaggerated manhwa powerhouse build, slicked-back black hair, white ribbed tank top, silver chain, black trousers, black trainers. Portrait + front + back. Known gap: back panel shows his head and bare back (no tank top) - describe the tank top in prompts."
+        },
+        {
+          "name": "Max anime sheet (v2)",
+          "path": "cast/anime/char_max_anime_sheet_v2.png",
+          "type": "image",
+          "status": "locked",
+          "role": "Anime Max, Chad's loser sidekick: fat and scruffy, spiky bleached-yellow hair, yellow chin-strap goatee with no moustache, stubble, red nose, nervous hopeful smile, oversized pinstripe suit hanging open over a white ribbed tank top, red suspenders, white socks, loafers. Portrait + front + back. Known gap: face drawn slimmer than the body - ask for chubby cheeks and a double chin in prompts."
+        }
+      ]
+    },
+    {
       "id": "props",
       "title": "2. Props",
       "note": "Objects the scripts use. Keep the same prop image across episodes.",

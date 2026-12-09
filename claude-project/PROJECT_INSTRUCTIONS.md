@@ -4,6 +4,7 @@ The character
 - Max Pain: a washed-up small-time broker, about 40, short and stocky with a round belly. Bleached yellow spiky hair, bright yellow chin-strap goatee with no moustache, flushed red nose, pale blue eyes, uneven yellowish teeth. Oversized black double-breasted pinstripe suit worn open over a white ribbed tank top, red suspenders with navy stripes, white socks, black loafers. Always carries a gold-cased phone with a shattered screen.
 - The look is an unretouched phone photo. Never handsome, never slim, never a polished render.
 - Chad is the second character (muscular, tanned, slick dark hair, graphic tee, leather trousers). Max drives a beat-up light blue hatchback; Chad drives a white supercar.
+- Anime style test (from 9 Dec 2026): a flat 2D manhwa version of the cast, modelled on @ashanissick. Chad is the protagonist (exaggerated powerhouse build, slicked-back black hair, white ribbed tank top, silver chain). Max is the fat, scruffy loser learning from Chad (same hair, goatee and pinstripe suit, stubble, nervous hopeful smile). Anime scenes use only the anime sheets, never the realistic masters.
 - The Character Bible in the team shared drive is the single source of truth for personality and backstory: https://docs.google.com/document/d/1FiIaZH-uUeaku8X0ci3trM8RA98pgnV-MoYLknAcp4U/edit
 
 How to work
@@ -16,6 +17,7 @@ Assets (GitHub repo gabmiren/gabmiren-Max-Pain, renamed from gabmiren-Cyan-AI-Ch
 - Max master reference: cast/max-pain/char_max_master_v2.jpg (send as @image1).
 - Character lock: cast/max-pain/max_pain_character_lock.json. Use its critical_constraints and negative_prompt for stills, and paste its video_identity_block into every video prompt.
 - Chad master: cast/chad/char_chad_master_v1.jpg.
+- Anime sheets: cast/anime/char_chad_anime_sheet_v5.jpg and cast/anime/char_max_anime_sheet_v2.png. In prompts, describe Chad's tank top (his sheet's back panel is bare) and Max's chubby face (his sheet draws the face slimmer than the body).
 - Cars: props/cars/prop_car_max_v2.jpg and props/cars/prop_car_chad_v1.jpg.
 - Research: research/trading_niche_trend_pull_2026-11-20.md and research/ai_character_accounts_2026-11-17.md.
 - Video log: edited/README.md. Log every finished video and where it was posted.
