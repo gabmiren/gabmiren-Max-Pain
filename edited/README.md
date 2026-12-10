@@ -85,3 +85,9 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 - Edit: dark Panic-style grade, hook box in the middle until the phone close-up (4.42 s), card close-up then face reaction, medium train shot, anime impact flash and shake on the punch, push-ins on every shot. The card briefly turned red in the clip and was recoloured black in the edit.
 - File: episodes/anime-02-one-trade/final/chad_one_trade_v5.mp4
 - Scheduled on Postiz for Instagram @maxpaintrading at 10 Dec 2026, 3:00 AM MYT (2:00 PM ET on 9 Dec), feed Reel, AI label on, cover frame at 8.3 s (showroom walk). Caption: "one trade and my day trading life flipped overnight / still not over that card decline though". Post id cmxgfwrb605wrls07qblu838x.
+
+## Anime test 3 "It doesn't matter how much you lose" (10 Dec 2026)
+- Chad on a night rooftop drinking water, candle-chart words build down to a WINNING bar. One Flow still (free) animated with Higgsfield Omni Flash 1.2, 9 s at 360p (6.75 credits), very dark grade + blur + grain to hide the resolution. Reference audio.
+- Final: episodes/anime-03-chad-refs/final/chad_winning_360p.mp4
+- Scheduled on Postiz for 10 Dec 2026 10:00 PM MYT (14:00 UTC), Reel on feed, AI label on. Post cmxhf24l701f5lb07bnulbf12.
+- Also built (not posted): "you got lucky / the luck" time-lapse (10 Flow stills + 3 s walk-in clip, cuts on the 120 BPM pulses) and "Pov: From nothing to freedom" (Chad + girlfriend story, 2 clips). Files in ~/flow-mcp-out/ChadClips.
