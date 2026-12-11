@@ -92,3 +92,9 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 - Scheduled on Postiz for 10 Dec 2026 10:00 PM MYT (14:00 UTC), Reel on feed, AI label on. Post cmxhf24l701f5lb07bnulbf12.
 - "you got lucky / the luck": time-lapse from 10 Flow stills + a 3 s walk-in clip (720p, 6.75 credits), every change cut on the 120 BPM pulses, caption in the middle with a light darken. Final: episodes/anime-03-chad-refs/final/chad_lucky.mp4. Scheduled 11 Dec 2026 2:00 AM MYT (10 Dec 18:00 UTC), post cmxhh771902adjr07hygf1atp.
 - "Pov: From nothing to freedom": Chad + girlfriend story, stills + 2 clips (hug 3 s, old couple 6 s, 720p), CRT balance text fitted to the screen, black title box, plain laptop in the ending. Final: episodes/anime-03-chad-refs/final/chad_freedom.mp4. Scheduled 11 Dec 2026 6:00 AM MYT (10 Dec 22:00 UTC), post cmxhh772202aejr07hkli88xp.
+
+## Anime test 4 "when max calls vs when she calls" (11 Dec 2026)
+- Chad declines Max's call, gets "come pick me up" from his girlfriend, launches the red LaFerrari through town, picks her up past a waving Max and leaves him in tyre smoke. 10 Flow stills (free) + 10 Flow clips (Omni 1.2 Flash 720p, 102 Flow credits), BGM from a reference reel at -5 dB, white flashes on hard cuts, Max's Japanese speech muted. 28.6 s, v4.
+- Notes for next time: driving shots (about 11 s and 14 s) show no driver, so put Chad visibly behind the wheel; Max's face drifts off-model around 23 s.
+- Final: episodes/anime-04-chad-pickup/final/chad_pickup.mp4
+- Scheduled on Postiz for Instagram @maxpaintrading at 12 Dec 2026, 2:00 AM MYT (11 Dec 18:00 UTC), 4 hours after the 10:00 PM post, feed Reel, AI label on, cover frame at 2.5 s (lock screen with the hook). Caption: "max called twice and got declined / she texted once and the whole street heard the engine". Post cmxiovg0g004imo07n167mi1o.
