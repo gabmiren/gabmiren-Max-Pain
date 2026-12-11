@@ -98,3 +98,12 @@ The seven separate 480p scene clips were working files and no longer exist. The 
 - Notes for next time: driving shots (about 11 s and 14 s) show no driver, so put Chad visibly behind the wheel; Max's face drifts off-model around 23 s.
 - Final: episodes/anime-04-chad-pickup/final/chad_pickup.mp4
 - Scheduled on Postiz for Instagram @maxpaintrading at 12 Dec 2026, 2:00 AM MYT (11 Dec 18:00 UTC), 4 hours after the 10:00 PM post, feed Reel, AI label on, cover frame at 2.5 s (lock screen with the hook). Caption: "max called twice and got declined / she texted once and the whole street heard the engine". Post cmxiovg0g004imo07n167mi1o.
+
+## 80s cel / manga comics batch (scheduled 11 Dec 2026)
+All six in episodes/anime-04-comics/final/, Reels on feed, AI label on, Instagram @maxpaintrading via Postiz.
+- cel_ep1_teach_me_sensei.mp4: Sat 12 Dec 6:00 AM MYT (11 Dec 22:00 UTC), post cmxishe1q015xno0717j9xzla
+- manga_car_v4.mp4 (manga panels in colour, akward2 at -8 dB, white flash cuts): Sat 12 Dec 10:00 PM MYT, post cmxishe2x015yno07h6yeq23r
+- cel_ep3_3am.mp4: Sun 13 Dec 2:00 AM MYT, post cmxishe3q015zno075y7ax4bm
+- manga_lottery_cel80s_v2.mp4: Sun 13 Dec 6:00 AM MYT, post cmxishe4g0160no07sinsi0a9
+- cel_ep2_first_stop_loss.mp4: Sun 13 Dec 10:00 PM MYT, post cmxishe550161no07aljfad3j
+- cel_ep4_morning_routine.mp4: Mon 14 Dec 2:00 AM MYT, post cmxishe5x0162no07bv7or17o
