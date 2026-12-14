@@ -107,3 +107,6 @@ All six in episodes/anime-04-comics/final/, Reels on feed, AI label on, Instagra
 - manga_lottery_cel80s_v2.mp4: Sun 13 Dec 6:00 AM MYT, post cmxishe4g0160no07sinsi0a9
 - cel_ep2_first_stop_loss.mp4: Sun 13 Dec 10:00 PM MYT, post cmxishe550161no07aljfad3j
 - cel_ep4_morning_routine.mp4: Mon 14 Dec 2:00 AM MYT, post cmxishe5x0162no07bv7or17o
+
+## I Couldn't Afford Steak (Pixar-style 3D series)
+- Ep 1 (Max Pain Pixar Ep1 9x16.mp4, 57.5 s, Happy Wan 720p, hook "pov: you can't afford steak... yet", cover "Episode 1 / I Couldn't Afford Steak"): Tue 15 Dec 12:00 AM MYT. Instagram post cmxndgpde079wmq07zsibqjaa, Facebook (Max Pain Trading) post cmxndgpen079xmq07jq1rndux. Media on branch pixar-skit-media/post.
